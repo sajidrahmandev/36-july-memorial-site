@@ -1,0 +1,72 @@
+/* Universal Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #2d3436;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.hero-section {
+  height: 400px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("./assets/unnamed.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.tribute-bar {
+  background: #d63031;
+  color: white;
+  padding: 10px 0;
+  font-weight: bold;
+}
+.section-title {
+    text-align: center;
+    margin: 50px 0 20px 0;
+    font-size: 2rem;
+    color: #2d3436;
+}
+
+
+.flex-box {
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around; 
+    align-items: center;
+    flex-wrap: wrap; 
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ddd; 
+    padding: 20px; 
+    margin: 10px; 
+    text-align: center;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
